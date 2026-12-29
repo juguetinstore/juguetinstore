@@ -1,6 +1,6 @@
 // ======================================================================
 // catalogo.js de Juguetinstore - generado automaticamente por scripts/sync_catalogos.py
-// (2026-12-29 01:33). NO editar a mano: el cron de GitHub Actions lo regenera.
+// (2026-12-29 14:42). NO editar a mano: el cron de GitHub Actions lo regenera.
 // Fuente: inventario de juguetes publicado por la jugueteria
 // (github.com/jugueteriataiwanoficial/jugueteriataiwan). Precio de vitrina (Precio 2) tal cual; el margen del panel se aplica en la tienda.
 // ======================================================================
@@ -530,7 +530,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"abanico-madera-tablilla",n:"Abanico Madera Tablilla",p:5000,cat:"cacharro",prov:"tw",cid:"JUG-0613",img:"img/p/7303d429f64b5e49.webp",sku:"7702202441201"},
 {id:"burbujero-tijera-41cm",n:"Burbujero Tijera 41cm",p:5000,cat:"burbujeros",prov:"tw",cid:"JUG-0614",img:"img/p/26ffa3f7e7016f93.webp",sku:"04929"},
 {id:"carta-roja-ono",n:"Carta Roja Ono",p:5000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-0615",img:"img/p/e25e930ca0bf2bae.webp",sku:"2024061102099"},
-{id:"vaso-pitillo-plastico-con-tapa-frutas-500-ml-2",n:"Vaso Pitillo Plastico con Tapa Frutas 500 Ml",p:5000,cat:"termos",prov:"tw",cid:"JUG-0616",img:"img/p/0f39fe33e588b62f.webp",imgs:["img/p/578911b0a4f500c3.webp"],sku:"2019202223887"},
+{id:"vaso-pitillo-plastico-con-tapa-frutas-500-ml-2",n:"Vaso Pitillo Plastico con Tapa Frutas 500 Ml",p:5000,cat:"termos",prov:"tw",cid:"JUG-0616",img:"img/p/578911b0a4f500c3.webp",imgs:["img/p/0f39fe33e588b62f.webp"],sku:"2019202223887"},
 {id:"domino-infantil-madera-1",n:"Domino Infantil Madera",p:10000,cat:"didactico",prov:"tw",cid:"JUG-0617",img:"img/p/62791c45ec3dd0c5.webp",sku:"03700"},
 {id:"vaso-pitillo-plastico-con-tapa-frutas-500-ml-1",n:"Vaso Pitillo Plastico con Tapa Frutas 500 Ml",p:5000,cat:"termos",prov:"tw",cid:"JUG-0620",img:"img/p/86b7d636b449fd9b.webp",imgs:["img/p/ceec4ee6149263fb.webp"],sku:"2019202223870"},
 {id:"carro-policia-en-blister-10cm15cm",n:"Carro Policia en Blister 10cm*15cm",p:10000,cat:"jugueteria",prov:"tw",cid:"JUG-0619",img:"img/p/757f60bddfcaf684.webp",sku:"6603888895689"},
@@ -689,7 +689,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"jenga-numeros-caja-roja-x54-piezas",n:"Jenga Numeros Caja Roja X54 Piezas",p:20000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-0818",img:"img/p/4aca277ea234987b.webp",sku:"7020241100034"},
 {id:"pikachu-grande-caja",n:"Pikachu Grande Caja",p:100000,cat:"colecciones",prov:"tw",cid:"JUG-0819",img:"img/p/8193a679df57ff1c.webp",sku:"03185"},
 {id:"jenga-pequeno-caja-azul-15cm5cm",n:"Jenga Pequeño Caja Azul 15cm*5cm",p:7000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-0820",img:"img/p/1e24ca04617299e2.webp",sku:"01827"},
-{id:"tambor-colombiano-3-14cmx19cm-la-caucanita",n:"Tambor Colombiano # 3 14cmx19cm la Caucanita",p:35000,cat:"jugueteria",prov:"tw",cid:"JUG-0821",img:"img/p/8070cc7b45aebca5.webp",imgs:["img/p/6fc852ef07e891f4.webp"],sku:"01138"},
+{id:"tambor-colombiano-3-14cmx19cm-la-caucanita",n:"Tambor Colombiano # 3 14cmx19cm la Caucanita",p:35000,cat:"jugueteria",prov:"tw",cid:"JUG-0821",img:"img/p/6fc852ef07e891f4.webp",imgs:["img/p/8070cc7b45aebca5.webp"],sku:"01138"},
 {id:"caja-piramide-rubik-3x3-hielo",n:"Caja Piramide Rubik 3x3 Hielo",p:35000,cat:"cubo-rubik",prov:"tw",cid:"JUG-0823",img:"img/p/8450fc394d763bcf.webp",sku:"7702202301741"},
 {id:"cartas-one-piece-caja-por-36-sobres",n:"Cartas One Piece Caja por 36 Sobres",p:35000,cat:"piñateria",prov:"tw",cid:"JUG-0825",img:"img/p/4bd6aec8ef1dd844.webp",sku:"04777"},
 {id:"cartas-pokemon-caja-x36-sobres-brillantes",n:"Cartas Pokemon Caja X36 Sobres Brillantes",p:35000,cat:"piñateria",prov:"tw",cid:"JUG-0826",img:"img/p/5feaff6fedc66919.webp",sku:"6931274765262"},
@@ -806,7 +806,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"cuadro-gemas-20cm20cm-con-tripode",n:"Cuadro Gemas 20cm*20cm con Tripode",p:11000,cat:"cacharro",prov:"tw",cid:"JUG-0941",img:"img/p/385d656fcb85d8d3.webp",sku:"9210250301081"},
 {id:"caja-armatodo-feelo-130-piezas-freestyle-assembly-dream-factory-5-en-1",n:"Caja Armatodo Feelo 130 Piezas Freestyle Assembly Dream Factory 5 en 1",p:100000,cat:"armatodo",prov:"tw",cid:"JUG-0959",img:"img/p/b37c7bf9c52239f3.webp",sku:"01469"},
 {id:"kit-maquillaje-kuromi",n:"Kit Maquillaje Kuromi",p:35000,cat:"cacharro",prov:"tw",cid:"JUG-0951",img:"img/p/972e10553f6835d8.webp",sku:"03180"},
-{id:"tambor-colombiano-4-20cm-x-19cm-la-caucanita",n:"Tambor Colombiano # 4 20cm x 19cm la Caucanita",p:40000,cat:"jugueteria",prov:"tw",cid:"JUG-0958",img:"img/p/1b62037811cc4396.webp",imgs:["img/p/16c4988f39e8a1d4.webp"],sku:"01139"},
+{id:"tambor-colombiano-4-20cm-x-19cm-la-caucanita",n:"Tambor Colombiano # 4 20cm x 19cm la Caucanita",p:40000,cat:"jugueteria",prov:"tw",cid:"JUG-0958",img:"img/p/16c4988f39e8a1d4.webp",imgs:["img/p/1b62037811cc4396.webp"],sku:"01139"},
 {id:"animales-salvajes-plastico-caja-x6",n:"Animales Salvajes Plastico Caja X6",p:8000,cat:"animales",prov:"tw",cid:"JUG-0963",img:"img/p/587b8a83514c0ba9.webp",sku:"01740"},
 {id:"caja-kit-de-unas",n:"Caja Kit de Uñas",p:7000,cat:"piñateria",prov:"tw",cid:"JUG-0960",img:"img/p/c00665312e19be11.webp",sku:"6906977780188"},
 {id:"dinosaurio-de-plastico-con-sonido-10",n:"Dinosaurio de Plastico con Sonido",p:40000,cat:"jugueteria",prov:"tw",cid:"JUG-0966",img:"img/p/2b34109a20ecafb2.webp",sku:"01382"},
@@ -1198,7 +1198,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"4-en-linea-en-caja-grande",n:"4 en Linea en Caja Grande",p:20000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-1417",img:"img/p/3657ffa8a1cb461f.webp",sku:"7708177032222"},
 {id:"muneco-pilar-con-dos-espadas-y-base",n:"Muñeco Pilar con Dos Espadas y Base",p:100000,cat:"colecciones",prov:"tw",cid:"JUG-1419",img:"img/p/da7d6a2a6cb5458f.webp",sku:"01919"},
 {id:"tetri-transparente",n:"Tetri Transparente",p:10000,cat:"cacharro",prov:"tw",cid:"JUG-1416",img:"img/p/6bf18827dd8d347f.webp",sku:"9009202403146"},
-{id:"llavero-luz",n:"Llavero Luz",p:10000,cat:"jugueteria",prov:"tw",cid:"JUG-1422",img:"img/p/b87b589d7b45a1e3.webp",imgs:["img/p/e3e9ab5ff2234a08.webp"],sku:"03119"},
+{id:"llavero-luz",n:"Llavero Luz",p:10000,cat:"jugueteria",prov:"tw",cid:"JUG-1422",img:"img/p/e3e9ab5ff2234a08.webp",imgs:["img/p/b87b589d7b45a1e3.webp"],sku:"03119"},
 {id:"bolsa-juguete-caballo-de-baterias-con-accesorio",n:"Bolsa Juguete Caballo de Baterias con Accesorio",p:10000,cat:"jugueteria",prov:"tw",cid:"JUG-1423",img:"img/p/3706bfae98c1d03f.webp",sku:"6954000000024"},
 {id:"peluche-como-entregar-a-tu-dragon",n:"Peluche Como Entregar A Tu Dragon",p:20000,cat:"peluches",prov:"tw",cid:"JUG-1427",img:"img/p/0c0e76da876b34b4.webp",sku:"04176"},
 {id:"juego-misterio-harry-potter-cluedo",n:"Juego Misterio Harry Potter Cluedo",p:100000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-1428",img:"img/p/1fa0011ab4e68d27.webp",sku:"02328"},
@@ -1508,7 +1508,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"bolsa-monstricos-coleccion-x6-anime",n:"Bolsa Monstricos Colección X6 Anime",p:30000,cat:"colecciones",prov:"tw",cid:"JUG-1746",img:"img/p/cc78be8932c0f45a.webp",sku:"01035"},
 {id:"caja-dende-saliendo-del-huevo-anime",n:"Caja Dende Saliendo del Huevo Anime",p:30000,cat:"colecciones",prov:"tw",cid:"JUG-1747",img:"img/p/e951f93989357baf.webp",sku:"01313"},
 {id:"encajable-surtido-tabla-30cm30cm",n:"Encajable Surtido Tabla 30cm*30cm",p:22000,cat:"didactico",prov:"tw",cid:"JUG-1748",img:"img/p/61749cb39bb18ca1.webp",sku:"04533"},
-{id:"bolsa-sonaleros-pandereta",n:"Bolsa Sonaleros Pandereta",p:22000,cat:"bebe",prov:"tw",cid:"JUG-1749",img:"img/p/f7795b5e33b83a3e.webp",imgs:["img/p/98c0a41fcd3161ff.webp"],sku:"2024011223645"},
+{id:"bolsa-sonaleros-pandereta",n:"Bolsa Sonaleros Pandereta",p:22000,cat:"bebe",prov:"tw",cid:"JUG-1749",img:"img/p/98c0a41fcd3161ff.webp",imgs:["img/p/f7795b5e33b83a3e.webp"],sku:"2024011223645"},
 {id:"caja-armable-harry",n:"Caja Armable Harry",p:220000,cat:"armatodo",prov:"tw",cid:"JUG-1750",img:"img/p/763e6576d70f4ac3.webp",sku:"01965"},
 {id:"dado-25mm-transparente-puntos-tricolor",n:"Dado 25mm Transparente Puntos Tricolor",p:1200,cat:"juego-de-mesa",prov:"tw",cid:"JUG-1751",img:"img/p/a8b77046e4f5fc13.webp",sku:"7702222410942"},
 {id:"carton-truco-de-magia-copa-y-bolita-x20",n:"Carton Truco de Magia Copa y Bolita X20",p:35000,cat:"piñateria",prov:"tw",cid:"JUG-1752",img:"img/p/e877d1031719ff37.webp",sku:"00799"},
@@ -1598,12 +1598,12 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"tortuga-ninja-x4",n:"Tortuga Ninja X4",p:80000,cat:"colecciones",prov:"tw",cid:"JUG-1849",img:"img/p/898c1cd5ac622bd2.webp",sku:"04963"},
 {id:"harry-potter-x6",n:"Harry Potter X6",p:40000,cat:"colecciones",prov:"tw",cid:"JUG-1850",img:"img/p/24436d069c372627.webp",sku:"04649"},
 {id:"dron-control-remoto-camara-y-luces-1",n:"Dron Control Remoto Camara y Luces",p:250000,cat:"deporte",prov:"tw",cid:"JUG-1853",img:"img/p/c5f06d589601dced.webp",sku:"6603888898925"},
-{id:"termo-pastel-con-stiker-x3",n:"Termo Pastel con Stiker X3",p:32000,cat:"termos",prov:"tw",cid:"JUG-1854",img:"img/p/a596d210cea31ea4.webp",imgs:["img/p/634f84bb055f995d.webp","img/p/6a5b3956c0121d96.webp","img/p/64ade8c1ac8a3822.webp"],sku:"7702202411303"},
+{id:"termo-pastel-con-stiker-x3",n:"Termo Pastel con Stiker X3",p:32000,cat:"termos",prov:"tw",cid:"JUG-1854",img:"img/p/64ade8c1ac8a3822.webp",imgs:["img/p/8ad0247ddf87d652.webp","img/p/4de47f156b7f685f.webp","img/p/a596d210cea31ea4.webp"],sku:"7702202411303"},
 {id:"caja-armable-sembo-1716-piezas-destroyer",n:"Caja Armable Sembo 1716 Piezas Destroyer",p:350000,cat:"armatodo",prov:"tw",cid:"JUG-1855",img:"img/p/a598a740802c3ecb.webp",sku:"6970556356149"},
 {id:"estufa-plastica-con-pitadora",n:"Estufa Plastica con Pitadora",p:25000,cat:"jugueteria",prov:"tw",cid:"JUG-1857",img:"img/p/2bf040f559e90bb9.webp",sku:"01256"},
 {id:"ajedrez-madera-no-3-30cmx30cm",n:"Ajedrez Madera No. 3 30cmx30cm",p:50000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-1858",img:"img/p/7025cca3411eb57e.webp",sku:"01409"},
 {id:"estuche-plumones-y-micropunta-x120-piezas",n:"Estuche Plumones y Micropunta X120 Piezas",p:100000,cat:"escolar",prov:"tw",cid:"JUG-1859",img:"img/p/2fea919f8dd1db1d.webp",sku:"6940324109796"},
-{id:"tabla-juego-didactico-rompecabeza-alto-relieve-de-4-piezas-dinosaurio-madera",n:"Tabla Juego Didactico Rompecabeza Alto Relieve de 4 Piezas Dinosaurio Madera",p:25000,cat:"didactico",prov:"tw",cid:"JUG-1860",img:"img/p/6c6729e7abecdbb6.webp",imgs:["img/p/e2574c93ebec65d1.webp"],sku:"7702202261151"},
+{id:"tabla-juego-didactico-rompecabeza-alto-relieve-de-4-piezas-dinosaurio-madera",n:"Tabla Juego Didactico Rompecabeza Alto Relieve de 4 Piezas Dinosaurio Madera",p:25000,cat:"didactico",prov:"tw",cid:"JUG-1860",img:"img/p/e2574c93ebec65d1.webp",imgs:["img/p/6c6729e7abecdbb6.webp"],sku:"7702202261151"},
 {id:"termo-surtido-estampado-500ml-3",n:"Termo Surtido Estampado 500ml",p:25000,cat:"termos",prov:"tw",cid:"JUG-1861",img:"img/p/a25155bff46bc8db.webp",sku:"7702202411204"},
 {id:"ajedrez-magnetico-caja-roja-195-x-195-cm",n:"Ajedrez Magnetico Caja Roja 19.5 x 19.5 Cm",p:10000,cat:"juego-de-mesa",prov:"tw",cid:"JUG-1862",img:"img/p/be6fa645febbadc0.webp",sku:"7702202584083"},
 {id:"rompecabeza-frutas-caja",n:"Rompecabeza Frutas Caja",p:50000,cat:"didactico",prov:"tw",cid:"JUG-1863",img:"img/p/4eff4c8f3af12dfa.webp",sku:"04516"},
@@ -1664,7 +1664,7 @@ const CATALOGO_JUGUETINSTORE=[
 {id:"caja-muneco-sorpresa-con-base-y-carta",n:"Caja Muñeco Sorpresa con Base y Carta",p:5000,cat:"piñateria",prov:"tw",cid:"JUG-1918",img:"img/p/8438a57098a7d476.webp",sku:"6908761547021"},
 {id:"llavero-peuche-kuromi-vestido-cuadros",n:"Llavero Peuche Kuromi Vestido Cuadros",p:10000,cat:"peluches",prov:"tw",cid:"JUG-0691",img:"img/p/997b7db7f7a168dd.webp",sku:"04188"},
 {id:"bolsa-muneco-fase-4-anime",n:"Bolsa Muñeco Fase 4 Anime",p:100000,cat:"colecciones",prov:"tw",cid:"JUG-1919",img:"img/p/5d0bd187c96ef8c0.webp",sku:"01369"},
-{id:"caja-juguete-muneca-de-anime",n:"Caja Juguete Muñeca de Anime",p:170000,cat:"colecciones",prov:"tw",cid:"JUG-0122",img:"img/p/bb23f584e6d2ee7c.webp",imgs:["img/p/ee42e6f8bb308ab6.webp"],sku:"00829"},
+{id:"caja-juguete-muneca-de-anime",n:"Caja Juguete Muñeca de Anime",p:170000,cat:"colecciones",prov:"tw",cid:"JUG-0122",img:"img/p/ee42e6f8bb308ab6.webp",imgs:["img/p/bb23f584e6d2ee7c.webp"],sku:"00829"},
 {id:"bolsa-ollas-en-aluminio-con-licuadora-cocina",n:"Bolsa Ollas en Aluminio con Licuadora Cocina",p:12000,cat:"jugueteria",prov:"tw",cid:"JUG-1922",img:"img/p/5efb026064561b32.webp",sku:"01251"},
 {id:"bolsa-ollas-en-aluminio-con-vianda-cocina",n:"Bolsa Ollas en Aluminio con Vianda Cocina",p:12000,cat:"jugueteria",prov:"tw",cid:"JUG-1923",img:"img/p/7fdfc979b0772901.webp",imgs:["img/p/ced02cfad2896518.webp"],sku:"01250"},
 {id:"bolsa-valla-entrenamiento",n:"Bolsa Valla Entrenamiento",p:25000,cat:"deporte",prov:"tw",cid:"JUG-1924",img:"img/p/7b22fa118d2aa15d.webp",imgs:["img/p/754f8d5c5cda050c.webp"],sku:"7707193622943"},
